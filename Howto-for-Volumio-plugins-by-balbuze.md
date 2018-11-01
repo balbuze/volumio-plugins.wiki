@@ -1,11 +1,9 @@
+# to be completed
 ## Volumio Brutefir plugin wiki
 This plugin allows to install and use brutefir in volumio2.
 
 ### How to install
 Before using the plugin, you have to have a working, well configured volumio system, with the good dac, volume mixer.
-Just download brutefir.zip and drop it in plugin install page of volumio
-Enable the plugin and wait about 10 sec.
-If everything is fine, test with a track. Go in plugin settings and test the equalizer, or in advanced settings, set your own filter. (Several filters are provided just to test! Don't expect a sound improvement!
 ### How to use custom filters ?
 Drop your filters you have generated in the folder /INTERNAL/brutefirfilters of volumio, using your files browser
 ![list of filters](https://github.com/balbuze/volumio-plugins/raw/master/plugins/miscellanea/brutefir2/pictreadme/listoffilters.png).
