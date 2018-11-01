@@ -1,4 +1,4 @@
-# to be completed
+# October, 31th 2018 ...to be completed
 ## Volumio Brutefir plugin wiki
 This plugin allows to install and use brutefir in volumio2.
 
