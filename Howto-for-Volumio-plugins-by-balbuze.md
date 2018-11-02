@@ -1,6 +1,10 @@
 ## Making DRC with Volumio and Brutefir
 
-Thanks to the plugin, you'll be able to apply __Digital Room Compensation__ to your system.
+Thanks to the plugin, you'll be able to apply __Digital Room Correction__ to your system.
+
+## What is DRC?
+
+The best thing is to read this <a href="https://en.wikipedia.org/wiki/Digital_room_correction"> : wikipedia DRC</a>
 
 To do that, several requirements :
 
